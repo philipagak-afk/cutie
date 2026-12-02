@@ -1,0 +1,247 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #100607;
+  color: #f5eee9;
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px 80px;
+  text-align: center;
+  background:
+  linear-gradient(rgba(16, 6, 7, 0.48), rgba(16, 6, 7, 0.82)),
+  url('https://images.unsplash.com/photo-1625232196845-e7b3b3f98cec?auto=format&fit=crop&w=2000&q=85')
+  center/cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    transparent 0%,
+    rgba(16, 6, 7, 0.4) 75%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 750px;
+  animation: appear 1.4s ease both;
+}
+
+.eyebrow {
+  color: #d99aaa;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 88px);
+  line-height: 1.12;
+  font-weight: 400;
+}
+
+.hero h1 span,
+.message h2 span,
+.birthday h2 span {
+  color: #d99aaa;
+  font-style: italic;
+}
+
+.hero-message {
+  max-width: 490px;
+  margin: 28px auto 35px;
+  color: #e3d5d4;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 15px 30px;
+  border: 1px solid #d99aaa;
+  color: #f5eee9;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #d99aaa;
+  color: #100607;
+}
+
+.hero-footer {
+  position: absolute;
+  bottom: 28px;
+  color: #c9aeb3;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.message {
+  padding: 120px 24px;
+  background: #f2e9e3;
+  color: #28171a;
+  text-align: center;
+}
+
+.message h2,
+.birthday h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 6vw, 60px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 35px;
+}
+
+.message h2 span {
+  color: #a45165;
+}
+
+.message > p:not(.eyebrow, .signature) {
+  max-width: 620px;
+  margin: 0 auto 20px;
+  font-size: 15px;
+  line-height: 2;
+  color: #69575a;
+}
+
+.message .eyebrow {
+  color: #a45165;
+}
+
+.signature {
+  margin-top: 40px;
+  color: #a45165;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-style: italic;
+}
+
+.birthday {
+  min-height: 75vh;
+  padding: 120px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(16, 6, 7, 0.88), rgba(16, 6, 7, 0.95)),
+    url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1800&q=85')
+    center/cover no-repeat;
+}
+
+.birthday h2 {
+  max-width: 700px;
+}
+
+.birthday > p:not(.eyebrow) {
+  max-width: 530px;
+  color: #d8c5c5;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.birthday button {
+  margin-top: 35px;
+  padding: 16px 30px;
+  background: #d99aaa;
+  border: none;
+  color: #190b0e;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.birthday button:hover {
+  background: #f0c2ce;
+  transform: translateY(-3px);
+}
+
+.surprise-message {
+  max-width: 500px;
+  margin-top: 35px;
+  padding: 30px;
+  border: 1px solid rgba(217, 154, 170, 0.4);
+  background: rgba(255, 255, 255, 0.04);
+  animation: appear 0.7s ease both;
+}
+
+.surprise-message h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: #d99aaa;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.surprise-message p {
+  color: #e3d5d4;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 90vh;
+  }
+
+  .message,
+  .birthday {
+    padding: 90px 24px;
+  }
+
+  .eyebrow {
+    letter-spacing: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
